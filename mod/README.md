@@ -1,5 +1,11 @@
 # the-evil-within-vr — `mod/`
 
+> ### ⏸️ Paused (2026-10-27)
+>
+> **A VR mod for The Evil Within is being worked on** by someone else.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 A work-in-progress VR mod for **The Evil Within** (2014, Tango Gameworks /
 Bethesda), a game built on a heavily modified id Tech 5 engine with no existing
 VR modding framework.
@@ -16,7 +22,7 @@ VR modding framework.
 > VR headset.** Until you see that update here, treat this as developer
 > work-in-progress, not something to play.
 
-**Status: in active development, not playable in VR yet.** A first VR build, 0.1.0 (2026-10-11), is on
+**Status when paused: not playable in VR yet.** A first VR build, 0.1.0 (2026-10-11), is on
 the [Releases page](https://github.com/TefMeister/the-evil-within-vr/releases) as a milestone, not for playing: it reaches
 the headset, but the 3D picture and head tracking still need fixing. The groundwork below is the *stereo 6DOF core* — rendering the
 game from two eye viewpoints per frame and presenting it side-by-side on a flat
