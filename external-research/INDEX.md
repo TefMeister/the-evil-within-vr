@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no public VR mod found. Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: one web search and one GitHub search found no VR mod of The Evil Within. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no public VR mod found. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: one search found no public Evil Within VR mod. Nothing new._
 
